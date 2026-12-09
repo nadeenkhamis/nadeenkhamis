@@ -68,9 +68,11 @@ Here are some of the projects I've worked on:
 ---
 ## Connect With Me
 
-LinkedIn:(https://www.linkedin.com/in/nadeen-khamis-04b349265)
+LinkedIn:(https://www.linkedin.com/in/nadeen-khamis-04b349265) 
+
 Email:(nadeenkhamis1992@gmail.com)
-GitHub:"Explore My Projects" (https://github.com/nadeenkhamis)
+
+GitHub: "Explore My Projects" (https://github.com/nadeenkhamis)
 
 ---
 ## My Goal
