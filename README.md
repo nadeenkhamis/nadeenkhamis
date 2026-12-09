@@ -1,5 +1,5 @@
 
-![Logo](Profile Logo.jpeg)
+![logo](Profile Logo.jpeg)
 
 
 
