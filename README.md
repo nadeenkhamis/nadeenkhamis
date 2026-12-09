@@ -13,30 +13,22 @@ I'm a Junior Data Analyst passionate about working with data, discovering meanin
 I'm continuously developing my analytical and technical skills through practical projects and hands-on learning.
 
 ---
-## Skills & Tools 
 
-Data Analysis & Visualization
+🛠️ Technical Skills
 
-- Microsoft Excel.
-- Power BI.
-- SQL Server.
-- Python (Learning).
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge&logoColor=white" />
+</p>Core Competencies
 
-Data Preparation
-
-- Data Cleaning.
-- Data Transformation.
-- Power Query.
-- Data Quality Checks.
-
-Business Intelligence
-
-- DAX & Calculated Measures
-- Data Modeling.
-- KPI Development.
-- Dashboard Design.
-- Data Visualization.
-- Business Insights & Reporting.
+Area| Skills
+Data Analysis & Visualization| Microsoft Excel| Power BI | SQL Server|Python (Learning).
+Business Intelligence| DAX & Calculated Measures|Data Modeling|KPI Development| Dashboard Design.
+Data Preparation| Power Query|Data Cleaning|Data Transformation|Data Quality Checks.
 
 ---
 ## 📂Featured Projects
