@@ -1,5 +1,5 @@
 
-![logo](Profile Logo.jpeg)
+![logo](image.png)
 
 
 
