@@ -25,7 +25,7 @@ I'm continuously developing my analytical and technical skills through practical
   <img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge&logoColor=white" />
 </p>Core Competencies
 
-# Data Analysis & Visualization
+Data Analysis & Visualization
 
 Microsoft Excel
 Power BI
@@ -33,13 +33,13 @@ SQL Server
 Python (Learning)
 Data Preparation
 
-# Data Cleaning
+Data Cleaning
 Data Transformation
 Power Query
 Data Quality Checks
 Business Intelligence
 
-# DAX & Calculated Measures
+DAX & Calculated Measures
 Data Modeling
 KPI Development
 Dashboard Design
