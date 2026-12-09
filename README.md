@@ -3,7 +3,7 @@
 
 
 
-##Junior Data Analyst | Turning Data into Insights 📊
+## Junior Data Analyst | Turning Data into Insights 📊
 ---
 
 ## About Me
