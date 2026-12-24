@@ -1,9 +1,6 @@
 
 ![logo](banner.png)
 
-<p align="center">
-  <img src="banner.png" width="100%" alt="Nadeen Khamis - Junior Data Analyst">
-</p>
 
 <p align="center">
   <a href="[LINK_LINKEDIN](https://www.linkedin.com/in/nadeen-khamis-04b349265)"><img src="https://img.shields.io/badge/in-LinkedIn-C2455A?style=for-the-badge&labelColor=8E2F4B" alt="LinkedIn"></a>
