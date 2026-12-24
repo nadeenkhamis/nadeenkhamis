@@ -20,6 +20,8 @@ I'm continuously developing my analytical and technical skills through practical
 
 ---
 
+
+
 ## 🛠️ Technical Skills
 
 <p align="center">
@@ -31,50 +33,50 @@ I'm continuously developing my analytical and technical skills through practical
   <img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge&logoColor=white" />
 </p>
 
-Data Analysis & Visualization:
-
-  
-Microsoft Excel
-Power BI
-SQL Server
-Python (Learning)
-Data Preparation
-
-Data Cleaning:
-
-
-Data Transformation
-Power Query
-Data Quality Checks
-Business Intelligence
-
-DAX & Calculated Measures:
-
-
-Data Modeling
-KPI Development
-Dashboard Design
-Data Visualization
-Business Insights & Reporting
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📗 Excel</h3>
+<p>Data Cleaning · Power Query · Pivot Tables · Dashboards</p>
+</td>
+<td width="50%" valign="top">
+<h3>🗄️ SQL Server</h3>
+<p>Queries · Joins · Aggregations · CTEs · Window Functions</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📊 Power BI</h3>
+<p>Power Query · Data Modeling · DAX · KPIs · Interactive Dashboards</p>
+</td>
+<td width="50%" valign="top">
+<h3>🐍 Python</h3>
+<p>Programming Fundamentals · Currently Learning</p>
+</td>
+</tr>
+</table>
 
 ---
 ## 📂Featured Projects
 
 Here are some of the projects I've worked on:
 
-1. Superstore Sales Analysis
-
-- Data cleaning and preparation using Excel.
-- PivotTables and PivotCharts.
-- Sales and profit analysis.
-- Business insights and recommendations.
-
-2. Educational Platform Analysis
-
-- Data preparation and transformation using Power BI.
-- Data modeling and DAX measures.
-- Financial and operational performance analysis.
-- Interactive dashboards and executive summary.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 Educational Platform Analytics</h3>
+<p>Analysis of educational platform data to explore trends and insights.</p>
+<p><b>Tools:</b> ADD_TOOLS</p>
+<p><a href="https://github.com/nadeenkhamis/Educational_Platform_Analytics">View Project →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🛒 Superstore Sales Analysis</h3>
+<p>Analysis of Superstore data to explore sales performance and trends.</p>
+<p><b>Tools:</b> ADD_TOOLS</p>
+<p><a href="https://github.com/nadeenkhamis/SUPERSTORE-PROJECT">View Project →</a></p>
+</td>
+</tr>
+</table>
 
 ---
 ##  Currently Learning
