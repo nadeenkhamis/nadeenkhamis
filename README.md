@@ -14,13 +14,11 @@
 
 ## 👩‍💻About Me
 
-I'm a Junior Data Analyst passionate about working with data, discovering meaningful insights, and turning raw data into clear, useful information that supports better business decisions, experienced in data cleaning, transformation, and preparation, and Interested in building interactive dashboards and meaningful reports.
+I'm a Junior Data Analyst passionate about working with data, discovering meaningful insights, and turning raw data into clear, useful information that supports better business decisions. I'm experienced in data cleaning, transformation, and preparation, and I'm interested in building interactive dashboards and meaningful reports.
 
 I'm continuously developing my analytical and technical skills through practical projects and hands-on learning.
 
 ---
-
-
 
 ## 🛠️ Technical Skills
 
@@ -81,6 +79,7 @@ Here are some of the projects I've worked on:
 <p><b>Tools:</b> Power BI · Power Query · DAX</p>
 <p><a href="https://github.com/nadeenkhamis/DELTA-TECH-INTITUTE">View Project →</a></p>
 </td>
+</tr>
 </table>
 
 ---
