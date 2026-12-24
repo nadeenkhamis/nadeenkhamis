@@ -66,13 +66,13 @@ Here are some of the projects I've worked on:
 <td width="50%" valign="top">
 <h3>🎓 Educational Platform Analytics</h3>
 <p>Analysis of educational platform data to explore trends and insights.</p>
-<p><b>Tools:</b> ADD_TOOLS</p>
+<p><b>Tools:</b> Power BI · Power Query · DAX</p>
 <p><a href="https://github.com/nadeenkhamis/Educational_Platform_Analytics">View Project →</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🛒 Superstore Sales Analysis</h3>
 <p>Analysis of Superstore data to explore sales performance and trends.</p>
-<p><b>Tools:</b> ADD_TOOLS</p>
+<p><b>Tools:</b> Excel · Power Query · Pivot Tables</p>
 <p><a href="https://github.com/nadeenkhamis/SUPERSTORE-PROJECT">View Project →</a></p>
 </td>
 </tr>
