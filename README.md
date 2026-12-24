@@ -1,6 +1,15 @@
 
-![logo](image.png)
+![logo](banner.png)
 
+<p align="center">
+  <img src="banner.png" width="100%" alt="Nadeen Khamis - Junior Data Analyst">
+</p>
+
+<p align="center">
+  <a href="[LINK_LINKEDIN](https://www.linkedin.com/in/nadeen-khamis-04b349265)"><img src="https://img.shields.io/badge/in-LinkedIn-C2455A?style=for-the-badge&labelColor=8E2F4B" alt="LinkedIn"></a>
+  <a href="[https://wa.me/20XXXXXXXXXX](https://wa.me/nadeenelmezzine?s=t)"><img src="https://img.shields.io/badge/WhatsApp-E8685F?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="[LINK_GITHUB](https://github.com/nadeenkhamis)"><img src="https://img.shields.io/badge/GitHub-F28C55?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
 
 ## Junior Data Analyst | Turning Data into Insights 📊
