@@ -73,6 +73,7 @@ Here are some of the projects I've worked on:
 <p><b>Tools:</b> Excel · Power Query · Pivot Tables</p>
 <p><a href="https://github.com/nadeenkhamis/SUPERSTORE-PROJECT">View Project →</a></p>
 </td>
+<tr> 
 <td colspan="2" valign="top">
 <h3>🎓 Delta Tech Institute Analytics</h3>
 <p>Analysis of institute data to explore trends and insights.</p>
